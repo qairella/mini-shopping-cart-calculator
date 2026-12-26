@@ -11,6 +11,15 @@ average price, highest price, and lowest price.
 It also applies a 10% discount when the
 total purchase exceeds RM200.
 
+## Project Background
+This project was developed during my
+Foundation studies as part of my
+programming learning journey.
+
+It helped me understand basic C++ concepts
+such as arrays, loops, conditional
+statements and arithmetic operations.
+
 ## Features
 - Enter prices for 10 items
 - Display item price list
